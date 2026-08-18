@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblockfree_job_system.a CMakeFiles/lockfree_job_system.dir/src/image.cpp.o
+/usr/bin/ranlib liblockfree_job_system.a

@@ -1,0 +1,2434 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    searched_directories:
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/uname"
+      - "/usr/local/bin/uname"
+      - "/System/Cryptexes/App/usr/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Darwin - 24.6.0 - arm64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    searched_directories:
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/gmake"
+      - "/usr/local/bin/gmake"
+      - "/System/Cryptexes/App/usr/bin/gmake"
+      - "/usr/bin/gmake"
+      - "/bin/gmake"
+      - "/usr/sbin/gmake"
+      - "/sbin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/gmake"
+      - "/opt/homebrew/bin/gmake"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/gmake"
+      - "/Applications/ChatGPT.app/Contents/Resources/gmake"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/make"
+      - "/usr/local/bin/make"
+      - "/System/Cryptexes/App/usr/bin/make"
+    found: "/usr/bin/make"
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "g++"
+      - "cl"
+      - "bcc"
+      - "icpx"
+      - "icx"
+      - "clang++"
+    candidate_directories:
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    searched_directories:
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/c++"
+      - "/usr/local/bin/c++"
+      - "/System/Cryptexes/App/usr/bin/c++"
+    found: "/usr/bin/c++"
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/opt/homebrew/share/cmake/Modules/"
+    found: "/opt/homebrew/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is AppleClang, found in:
+        /Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/4.1.2/CompilerIdCXX/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:290 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Detecting CXX compiler apple sysroot: "/usr/bin/c++" "-E" "apple-sdk.cpp"
+        # 1 "apple-sdk.cpp"
+        # 1 "<built-in>" 1
+        # 1 "<built-in>" 3
+        # 513 "<built-in>" 3
+        # 1 "<command line>" 1
+        # 1 "<built-in>" 2
+        # 1 "apple-sdk.cpp" 2
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 1 3 4
+        # 89 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 90 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/TargetConditionals.h" 1 3 4
+        # 91 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 207 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 1 3 4
+        # 196 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 197 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
+        # 33 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h" 1 3 4
+        # 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 2 3 4
+        # 198 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 1 3 4
+        # 34 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 3 4
+        # 1 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h" 1 3 4
+        # 35 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h" 2 3 4
+        # 199 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h" 2 3 4
+        # 208 "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityMacros.h" 2 3 4
+        # 2 "apple-sdk.cpp" 2
+        
+        
+      Found apple sysroot: /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    searched_directories:
+      - "/usr/bin/objcopy"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/objcopy"
+      - "/usr/local/bin/objcopy"
+      - "/System/Cryptexes/App/usr/bin/objcopy"
+      - "/bin/objcopy"
+      - "/usr/sbin/objcopy"
+      - "/sbin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/objcopy"
+      - "/opt/homebrew/bin/objcopy"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/objcopy"
+      - "/Applications/ChatGPT.app/Contents/Resources/objcopy"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    searched_directories:
+      - "/usr/bin/readelf"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/readelf"
+      - "/usr/local/bin/readelf"
+      - "/System/Cryptexes/App/usr/bin/readelf"
+      - "/bin/readelf"
+      - "/usr/sbin/readelf"
+      - "/sbin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/readelf"
+      - "/opt/homebrew/bin/readelf"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/readelf"
+      - "/Applications/ChatGPT.app/Contents/Resources/readelf"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    searched_directories:
+      - "/usr/bin/dlltool"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/System/Cryptexes/App/usr/bin/dlltool"
+      - "/bin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/sbin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/dlltool"
+      - "/opt/homebrew/bin/dlltool"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/dlltool"
+      - "/Applications/ChatGPT.app/Contents/Resources/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    searched_directories:
+      - "/usr/bin/addr2line"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/addr2line"
+      - "/usr/local/bin/addr2line"
+      - "/System/Cryptexes/App/usr/bin/addr2line"
+      - "/bin/addr2line"
+      - "/usr/sbin/addr2line"
+      - "/sbin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/addr2line"
+      - "/opt/homebrew/bin/addr2line"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/addr2line"
+      - "/Applications/ChatGPT.app/Contents/Resources/addr2line"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    searched_directories:
+      - "/usr/bin/tapi"
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/System/Cryptexes/App/usr/bin/tapi"
+      - "/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/tapi"
+      - "/opt/homebrew/bin/tapi"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/tapi"
+      - "/Applications/ChatGPT.app/Contents/Resources/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Platform/Darwin.cmake:76 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake:32 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_INSTALL_NAME_TOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "install_name_tool"
+    candidate_directories:
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+    searched_directories:
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/install_name_tool"
+      - "/usr/local/bin/install_name_tool"
+      - "/System/Cryptexes/App/usr/bin/install_name_tool"
+    found: "/usr/bin/install_name_tool"
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-YBdfth"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-YBdfth"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-YBdfth'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_d2bd4/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_d2bd4.dir/build.make CMakeFiles/cmTC_d2bd4.dir/build
+        Building CXX object CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -Wl,-v -MD -MT CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Apple clang version 17.0.0 (clang-1700.0.13.5)
+        Target: arm64-apple-darwin24.6.0
+        Thread model: posix
+        InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+        clang++: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
+        ignoring nonexistent directory "/Library/Developer/CommandLineTools/usr/bin/../include/c++/v1"
+         "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=15.5 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb "-fdebug-compilation-dir=/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-YBdfth" -target-linker-version 1167.5 -v "-fcoverage-compilation-dir=/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-YBdfth" -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/17/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        clang -cc1 version 17.0.0 (clang-1700.0.13.5) default target arm64-apple-darwin24.6.0
+        ignoring nonexistent directory "/usr/local/include"
+        ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"
+        ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks"
+        ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1
+         /Library/Developer/CommandLineTools/usr/lib/clang/17/include
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include
+         /Library/Developer/CommandLineTools/usr/include
+         /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
+        End of search list.
+        Linking CXX executable cmTC_d2bd4
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d2bd4.dir/link.txt --verbose=1
+        Apple clang version 17.0.0 (clang-1700.0.13.5)
+        Target: arm64-apple-darwin24.6.0
+        Thread model: posix
+        InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+         "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 15.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_d2bd4 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
+        @(#)PROGRAM:ld PROJECT:ld-1167.5
+        BUILD 01:45:05 Apr 30 2025
+        configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em
+        will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
+        LTO support using: LLVM version 17.0.0 (static support for 29, runtime is 29)
+        TAPI support using: Apple TAPI version 17.0.0 (tapi-1700.0.3.5)
+        Library search paths:
+        	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib
+        	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift
+        Framework search paths:
+        	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks
+        /usr/bin/c++ -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_d2bd4
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:122 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Effective list of requested architectures (possibly empty)  : ""
+      Effective list of architectures found in the ABI info binary: "arm64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1]
+          add: [/Library/Developer/CommandLineTools/usr/lib/clang/17/include]
+          add: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+          add: [/Library/Developer/CommandLineTools/usr/include]
+        end of search list found
+        collapse include dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1]
+        collapse include dir [/Library/Developer/CommandLineTools/usr/lib/clang/17/include] ==> [/Library/Developer/CommandLineTools/usr/lib/clang/17/include]
+        collapse include dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+        collapse include dir [/Library/Developer/CommandLineTools/usr/include] ==> [/Library/Developer/CommandLineTools/usr/include]
+        implicit include dirs: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1;/Library/Developer/CommandLineTools/usr/lib/clang/17/include;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include;/Library/Developer/CommandLineTools/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-YBdfth']
+        ignore line: []
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_d2bd4/fast]
+        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_d2bd4.dir/build.make CMakeFiles/cmTC_d2bd4.dir/build]
+        ignore line: [Building CXX object CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -Wl -v -MD -MT CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Apple clang version 17.0.0 (clang-1700.0.13.5)]
+        ignore line: [Target: arm64-apple-darwin24.6.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
+        ignore line: [clang++: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
+        ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/usr/bin/../include/c++/v1"]
+        ignore line: [ "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=15.5 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb "-fdebug-compilation-dir=/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-YBdfth" -target-linker-version 1167.5 -v "-fcoverage-compilation-dir=/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-YBdfth" -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/17/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [clang -cc1 version 17.0.0 (clang-1700.0.13.5) default target arm64-apple-darwin24.6.0]
+        ignore line: [ignoring nonexistent directory "/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks"]
+        ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1]
+        ignore line: [ /Library/Developer/CommandLineTools/usr/lib/clang/17/include]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include]
+        ignore line: [ /Library/Developer/CommandLineTools/usr/include]
+        ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
+        ignore line: [End of search list.]
+        ignore line: [Linking CXX executable cmTC_d2bd4]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d2bd4.dir/link.txt --verbose=1]
+        ignore line: [Apple clang version 17.0.0 (clang-1700.0.13.5)]
+        ignore line: [Target: arm64-apple-darwin24.6.0]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
+        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 15.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_d2bd4 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
+          arg [/Library/Developer/CommandLineTools/usr/bin/ld] ==> ignore
+          arg [-demangle] ==> ignore
+          arg [-lto_library] ==> ignore, skip following value
+          arg [/Library/Developer/CommandLineTools/usr/lib/libLTO.dylib] ==> skip value of -lto_library
+          arg [-dynamic] ==> ignore
+          arg [-arch] ==> ignore
+          arg [arm64] ==> ignore
+          arg [-platform_version] ==> ignore
+          arg [macos] ==> ignore
+          arg [15.0.0] ==> ignore
+          arg [15.5] ==> ignore
+          arg [-syslibroot] ==> ignore
+          arg [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk] ==> ignore
+          arg [-mllvm] ==> ignore
+          arg [-enable-linkonceodr-outlining] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_d2bd4] ==> ignore
+          arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
+          arg [-search_paths_first] ==> ignore
+          arg [-headerpad_max_install_names] ==> ignore
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_d2bd4.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lc++] ==> lib [c++]
+          arg [-lSystem] ==> lib [System]
+          arg [/Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a] ==> lib [/Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
+        linker tool for 'CXX': /Library/Developer/CommandLineTools/usr/bin/ld
+        Library search paths: [;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift]
+        Framework search paths: [;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks]
+        remove lib [System]
+        remove lib [/Library/Developer/CommandLineTools/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
+        collapse library dir [/usr/local/lib] ==> [/usr/local/lib]
+        collapse library dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib]
+        collapse library dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift]
+        collapse framework dir [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks] ==> [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks]
+        implicit libs: [c++]
+        implicit objs: []
+        implicit dirs: [/usr/local/lib;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib;/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift]
+        implicit fwks: [/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Running the CXX compiler's linker: "/Library/Developer/CommandLineTools/usr/bin/ld" "-v"
+      @(#)PROGRAM:ld PROJECT:ld-1167.5
+      BUILD 01:45:05 Apr 30 2025
+      configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em
+      will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
+      LTO support using: LLVM version 17.0.0 (static support for 29, runtime is 29)
+      TAPI support using: Apple TAPI version 17.0.0 (tapi-1700.0.3.5)
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/FindThreads.cmake:99 (check_cxx_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "CMakeLists.txt:10 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-IuCTzh"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-IuCTzh"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-IuCTzh'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_5ddbc/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_5ddbc.dir/build.make CMakeFiles/cmTC_5ddbc.dir/build
+        Building CXX object CMakeFiles/cmTC_5ddbc.dir/src.cxx.o
+        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD   -MD -MT CMakeFiles/cmTC_5ddbc.dir/src.cxx.o -MF CMakeFiles/cmTC_5ddbc.dir/src.cxx.o.d -o CMakeFiles/cmTC_5ddbc.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-IuCTzh/src.cxx"
+        Linking CXX executable cmTC_5ddbc
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5ddbc.dir/link.txt --verbose=1
+        /usr/bin/c++ -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_5ddbc.dir/src.cxx.o -o cmTC_5ddbc
+        
+      exitCode: 0
+  -
+    kind: "find_package-v1"
+    backtrace:
+      - "CMakeLists.txt:43 (find_package)"
+    name: "benchmark"
+    configs:
+      -
+        filename: "benchmarkConfig.cmake"
+        kind: "cmake"
+      -
+        filename: "benchmark-config.cmake"
+        kind: "cmake"
+    version_request:
+      exact: false
+    settings:
+      required: "optional"
+      quiet: true
+      global: false
+      policy_scope: true
+      bypass_provider: false
+      names:
+        - "benchmark"
+      path_suffixes:
+        - ""
+      paths:
+        CMAKE_FIND_USE_CMAKE_PATH: true
+        CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+        CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+        CMAKE_FIND_USE_INSTALL_PREFIX: true
+        CMAKE_FIND_USE_PACKAGE_ROOT_PATH: true
+        CMAKE_FIND_USE_CMAKE_PACKAGE_REGISTRY: true
+        CMAKE_FIND_USE_SYSTEM_PACKAGE_REGISTRY: true
+        CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
+    candidates:
+      -
+        path: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/pkgRedirects/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/pkgRedirects/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Library/Frameworks/Python.framework/Versions/3.14/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Library/Frameworks/Python.framework/Versions/3.14/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/local/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/local/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/System/Cryptexes/App/usr/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/System/Cryptexes/App/usr/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/usr/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/homebrew/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Applications/ChatGPT.app/Contents/Resources/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Applications/ChatGPT.app/Contents/Resources/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Library/Developer/CommandLineTools/Library/Frameworks/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Library/Developer/CommandLineTools/Library/Frameworks/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Library/Frameworks/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Library/Frameworks/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/System/Library/Frameworks/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/System/Library/Frameworks/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/alexander/Applications/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Users/alexander/Applications/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Applications/benchmarkConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/Applications/benchmark-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+    found: null
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Network/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Developer/CommandLineTools/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/FindGit.cmake:86 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/FetchContent.cmake:1874 (find_package)"
+      - "/opt/homebrew/share/cmake/Modules/FetchContent.cmake:1609 (__FetchContent_populateSubbuild)"
+      - "/opt/homebrew/share/cmake/Modules/FetchContent.cmake:2145:EVAL:2 (__FetchContent_doPopulation)"
+      - "/opt/homebrew/share/cmake/Modules/FetchContent.cmake:2145 (cmake_language)"
+      - "/opt/homebrew/share/cmake/Modules/FetchContent.cmake:2384 (__FetchContent_Populate)"
+      - "CMakeLists.txt:55 (FetchContent_MakeAvailable)"
+    mode: "program"
+    variable: "GIT_EXECUTABLE"
+    description: "Git command line client"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "git"
+    candidate_directories:
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R/"
+      - "/Applications/ChatGPT.app/Contents/Resources/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/"
+      - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
+      - "/opt/homebrew/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/opt/homebrew/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+      - "/sw/bin/"
+      - "/sw/sbin/"
+      - "/sw/"
+      - "/opt/local/bin/"
+      - "/opt/local/sbin/"
+      - "/opt/local/"
+      - "/Users/alexander/Applications/"
+      - "/Applications/"
+    searched_directories:
+      - "/Library/Frameworks/Python.framework/Versions/3.14/bin/git"
+      - "/usr/local/bin/git"
+      - "/System/Cryptexes/App/usr/bin/git"
+    found: "/usr/bin/git"
+    search_context:
+      ENV{PATH}:
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/opt/homebrew/bin"
+        - "/Users/alexander/.codex/tmp/arg0/codex-arg07Hdn2R"
+        - "/Library/Frameworks/Python.framework/Versions/3.14/bin"
+        - "/Applications/ChatGPT.app/Contents/Resources"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/opt/homebrew"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_APPBUNDLE_PATH:
+        - "/Users/alexander/Applications"
+        - "/Applications"
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:135 (check_library_exists)"
+    checks:
+      - "Looking for shm_open in rt"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-Ofofv9"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-Ofofv9"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_LIB_RT"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-Ofofv9'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_773e0/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_773e0.dir/build.make CMakeFiles/cmTC_773e0.dir/build
+        Building CXX object CMakeFiles/cmTC_773e0.dir/CheckFunctionExists.cxx.o
+        /usr/bin/c++   -DCHECK_FUNCTION_EXISTS=shm_open -arch arm64 -MD -MT CMakeFiles/cmTC_773e0.dir/CheckFunctionExists.cxx.o -MF CMakeFiles/cmTC_773e0.dir/CheckFunctionExists.cxx.o.d -o CMakeFiles/cmTC_773e0.dir/CheckFunctionExists.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-Ofofv9/CheckFunctionExists.cxx"
+        Linking CXX executable cmTC_773e0
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_773e0.dir/link.txt --verbose=1
+        ld: library 'rt' not found
+        clang++: error: linker command failed with exit code 1 (use -v to see invocation)
+        /usr/bin/c++  -DCHECK_FUNCTION_EXISTS=shm_open -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_773e0.dir/CheckFunctionExists.cxx.o -o cmTC_773e0  -lrt
+        make[1]: *** [cmTC_773e0] Error 1
+        make: *** [cmTC_773e0/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:193 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WALL"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-zGwik9"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-zGwik9"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WALL"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-zGwik9'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_a4ae0/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_a4ae0.dir/build.make CMakeFiles/cmTC_a4ae0.dir/build
+        Building CXX object CMakeFiles/cmTC_a4ae0.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WALL  -Wall -std=c++17 -arch arm64   -Wall -MD -MT CMakeFiles/cmTC_a4ae0.dir/src.cxx.o -MF CMakeFiles/cmTC_a4ae0.dir/src.cxx.o.d -o CMakeFiles/cmTC_a4ae0.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-zGwik9/src.cxx"
+        Linking CXX executable cmTC_a4ae0
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a4ae0.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_a4ae0.dir/src.cxx.o -o cmTC_a4ae0
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:194 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WEXTRA"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-9dqAC2"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-9dqAC2"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WEXTRA"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-9dqAC2'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_13947/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_13947.dir/build.make CMakeFiles/cmTC_13947.dir/build
+        Building CXX object CMakeFiles/cmTC_13947.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WEXTRA  -Wall  -Wextra -std=c++17 -arch arm64   -Wextra -MD -MT CMakeFiles/cmTC_13947.dir/src.cxx.o -MF CMakeFiles/cmTC_13947.dir/src.cxx.o.d -o CMakeFiles/cmTC_13947.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-9dqAC2/src.cxx"
+        Linking CXX executable cmTC_13947
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_13947.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_13947.dir/src.cxx.o -o cmTC_13947
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:195 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSHADOW"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-5JV3dk"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-5JV3dk"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSHADOW"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-5JV3dk'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_03962/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_03962.dir/build.make CMakeFiles/cmTC_03962.dir/build
+        Building CXX object CMakeFiles/cmTC_03962.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSHADOW  -Wall  -Wextra  -Wshadow -std=c++17 -arch arm64   -Wshadow -MD -MT CMakeFiles/cmTC_03962.dir/src.cxx.o -MF CMakeFiles/cmTC_03962.dir/src.cxx.o.d -o CMakeFiles/cmTC_03962.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-5JV3dk/src.cxx"
+        Linking CXX executable cmTC_03962
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_03962.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_03962.dir/src.cxx.o -o cmTC_03962
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:196 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WFLOAT_EQUAL"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-SU786c"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-SU786c"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WFLOAT_EQUAL"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-SU786c'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_75d05/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_75d05.dir/build.make CMakeFiles/cmTC_75d05.dir/build
+        Building CXX object CMakeFiles/cmTC_75d05.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WFLOAT_EQUAL  -Wall  -Wextra  -Wshadow  -Wfloat-equal -std=c++17 -arch arm64   -Wfloat-equal -MD -MT CMakeFiles/cmTC_75d05.dir/src.cxx.o -MF CMakeFiles/cmTC_75d05.dir/src.cxx.o.d -o CMakeFiles/cmTC_75d05.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-SU786c/src.cxx"
+        Linking CXX executable cmTC_75d05
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_75d05.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_75d05.dir/src.cxx.o -o cmTC_75d05
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:197 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WOLD_STYLE_CAST"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-UpVy9a"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-UpVy9a"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WOLD_STYLE_CAST"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-UpVy9a'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_1ac89/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_1ac89.dir/build.make CMakeFiles/cmTC_1ac89.dir/build
+        Building CXX object CMakeFiles/cmTC_1ac89.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WOLD_STYLE_CAST  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast -std=c++17 -arch arm64   -Wold-style-cast -MD -MT CMakeFiles/cmTC_1ac89.dir/src.cxx.o -MF CMakeFiles/cmTC_1ac89.dir/src.cxx.o.d -o CMakeFiles/cmTC_1ac89.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-UpVy9a/src.cxx"
+        Linking CXX executable cmTC_1ac89
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1ac89.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_1ac89.dir/src.cxx.o -o cmTC_1ac89
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:198 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WCONVERSION"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-MDpZ5o"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-MDpZ5o"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WCONVERSION"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-MDpZ5o'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_1b045/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_1b045.dir/build.make CMakeFiles/cmTC_1b045.dir/build
+        Building CXX object CMakeFiles/cmTC_1b045.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WCONVERSION  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion -std=c++17 -arch arm64   -Wconversion -MD -MT CMakeFiles/cmTC_1b045.dir/src.cxx.o -MF CMakeFiles/cmTC_1b045.dir/src.cxx.o.d -o CMakeFiles/cmTC_1b045.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-MDpZ5o/src.cxx"
+        Linking CXX executable cmTC_1b045
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1b045.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_1b045.dir/src.cxx.o -o cmTC_1b045
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:200 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WERROR"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-5xJGcq"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-5xJGcq"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WERROR"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-5xJGcq'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_0b8b3/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_0b8b3.dir/build.make CMakeFiles/cmTC_0b8b3.dir/build
+        Building CXX object CMakeFiles/cmTC_0b8b3.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WERROR  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror -std=c++17 -arch arm64   -Werror -MD -MT CMakeFiles/cmTC_0b8b3.dir/src.cxx.o -MF CMakeFiles/cmTC_0b8b3.dir/src.cxx.o.d -o CMakeFiles/cmTC_0b8b3.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-5xJGcq/src.cxx"
+        Linking CXX executable cmTC_0b8b3
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0b8b3.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_0b8b3.dir/src.cxx.o -o cmTC_0b8b3
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:204 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSUGGEST_OVERRIDE"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-j3HLVE"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-j3HLVE"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSUGGEST_OVERRIDE"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-j3HLVE'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_33892/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_33892.dir/build.make CMakeFiles/cmTC_33892.dir/build
+        Building CXX object CMakeFiles/cmTC_33892.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSUGGEST_OVERRIDE  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override -std=c++17 -arch arm64   -Wsuggest-override -MD -MT CMakeFiles/cmTC_33892.dir/src.cxx.o -MF CMakeFiles/cmTC_33892.dir/src.cxx.o.d -o CMakeFiles/cmTC_33892.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-j3HLVE/src.cxx"
+        Linking CXX executable cmTC_33892
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_33892.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_33892.dir/src.cxx.o -o cmTC_33892
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:206 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_PEDANTIC"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-gM4hq7"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-gM4hq7"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_PEDANTIC"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-gM4hq7'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_81f9f/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_81f9f.dir/build.make CMakeFiles/cmTC_81f9f.dir/build
+        Building CXX object CMakeFiles/cmTC_81f9f.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_PEDANTIC  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic -std=c++17 -arch arm64   -pedantic -MD -MT CMakeFiles/cmTC_81f9f.dir/src.cxx.o -MF CMakeFiles/cmTC_81f9f.dir/src.cxx.o.d -o CMakeFiles/cmTC_81f9f.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-gM4hq7/src.cxx"
+        Linking CXX executable cmTC_81f9f
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_81f9f.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_81f9f.dir/src.cxx.o -o cmTC_81f9f
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:207 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_PEDANTIC_ERRORS"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-9w0nsS"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-9w0nsS"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_PEDANTIC_ERRORS"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-9w0nsS'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_b7175/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_b7175.dir/build.make CMakeFiles/cmTC_b7175.dir/build
+        Building CXX object CMakeFiles/cmTC_b7175.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_PEDANTIC_ERRORS  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors -std=c++17 -arch arm64   -pedantic-errors -MD -MT CMakeFiles/cmTC_b7175.dir/src.cxx.o -MF CMakeFiles/cmTC_b7175.dir/src.cxx.o.d -o CMakeFiles/cmTC_b7175.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-9w0nsS/src.cxx"
+        Linking CXX executable cmTC_b7175
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b7175.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_b7175.dir/src.cxx.o -o cmTC_b7175
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:208 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSHORTEN_64_TO_32"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-HUq0ji"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-HUq0ji"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSHORTEN_64_TO_32"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-HUq0ji'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_16df2/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_16df2.dir/build.make CMakeFiles/cmTC_16df2.dir/build
+        Building CXX object CMakeFiles/cmTC_16df2.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSHORTEN_64_TO_32  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32 -std=c++17 -arch arm64   -Wshorten-64-to-32 -MD -MT CMakeFiles/cmTC_16df2.dir/src.cxx.o -MF CMakeFiles/cmTC_16df2.dir/src.cxx.o.d -o CMakeFiles/cmTC_16df2.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-HUq0ji/src.cxx"
+        Linking CXX executable cmTC_16df2
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_16df2.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32 -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_16df2.dir/src.cxx.o -o cmTC_16df2
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:209 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_FSTRICT_ALIASING"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-zozhxT"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-zozhxT"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_FSTRICT_ALIASING"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-zozhxT'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_55775/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_55775.dir/build.make CMakeFiles/cmTC_55775.dir/build
+        Building CXX object CMakeFiles/cmTC_55775.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_FSTRICT_ALIASING  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing -std=c++17 -arch arm64   -fstrict-aliasing -MD -MT CMakeFiles/cmTC_55775.dir/src.cxx.o -MF CMakeFiles/cmTC_55775.dir/src.cxx.o.d -o CMakeFiles/cmTC_55775.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-zozhxT/src.cxx"
+        Linking CXX executable cmTC_55775
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_55775.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_55775.dir/src.cxx.o -o cmTC_55775
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:212 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-nR3eHj"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-nR3eHj"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-nR3eHj'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_18071/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_18071.dir/build.make CMakeFiles/cmTC_18071.dir/build
+        Building CXX object CMakeFiles/cmTC_18071.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations -std=c++17 -arch arm64   -Wno-deprecated-declarations -MD -MT CMakeFiles/cmTC_18071.dir/src.cxx.o -MF CMakeFiles/cmTC_18071.dir/src.cxx.o.d -o CMakeFiles/cmTC_18071.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-nR3eHj/src.cxx"
+        Linking CXX executable cmTC_18071
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_18071.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_18071.dir/src.cxx.o -o cmTC_18071
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:222 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-OK7HIz"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-OK7HIz"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WNO_DEPRECATED"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-OK7HIz'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_89aa8/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_89aa8.dir/build.make CMakeFiles/cmTC_89aa8.dir/build
+        Building CXX object CMakeFiles/cmTC_89aa8.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WNO_DEPRECATED  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated -std=c++17 -arch arm64   -Wno-deprecated -MD -MT CMakeFiles/cmTC_89aa8.dir/src.cxx.o -MF CMakeFiles/cmTC_89aa8.dir/src.cxx.o.d -o CMakeFiles/cmTC_89aa8.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-OK7HIz/src.cxx"
+        Linking CXX executable cmTC_89aa8
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_89aa8.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_89aa8.dir/src.cxx.o -o cmTC_89aa8
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:230 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WSTRICT_ALIASING"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-VhOYeP"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-VhOYeP"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WSTRICT_ALIASING"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-VhOYeP'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_795aa/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_795aa.dir/build.make CMakeFiles/cmTC_795aa.dir/build
+        Building CXX object CMakeFiles/cmTC_795aa.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WSTRICT_ALIASING  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -arch arm64   -Wstrict-aliasing -MD -MT CMakeFiles/cmTC_795aa.dir/src.cxx.o -MF CMakeFiles/cmTC_795aa.dir/src.cxx.o.d -o CMakeFiles/cmTC_795aa.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-VhOYeP/src.cxx"
+        Linking CXX executable cmTC_795aa
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_795aa.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_795aa.dir/src.cxx.o -o cmTC_795aa
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:235 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WD654"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-0F8ziI"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-0F8ziI"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WD654"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-0F8ziI'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_01142/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_01142.dir/build.make CMakeFiles/cmTC_01142.dir/build
+        Building CXX object CMakeFiles/cmTC_01142.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WD654  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -wd654 -std=c++17 -arch arm64   -wd654 -MD -MT CMakeFiles/cmTC_01142.dir/src.cxx.o -MF CMakeFiles/cmTC_01142.dir/src.cxx.o.d -o CMakeFiles/cmTC_01142.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-0F8ziI/src.cxx"
+        clang++: error: unknown argument: '-wd654'
+        clang++: error: unknown argument: '-wd654'
+        make[1]: *** [CMakeFiles/cmTC_01142.dir/src.cxx.o] Error 1
+        make: *** [cmTC_01142/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:236 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_WTHREAD_SAFETY"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-Ag7dHi"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-Ag7dHi"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_WTHREAD_SAFETY"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-Ag7dHi'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_ac5f2/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_ac5f2.dir/build.make CMakeFiles/cmTC_ac5f2.dir/build
+        Building CXX object CMakeFiles/cmTC_ac5f2.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_WTHREAD_SAFETY  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety -std=c++17 -arch arm64   -Wthread-safety -MD -MT CMakeFiles/cmTC_ac5f2.dir/src.cxx.o -MF CMakeFiles/cmTC_ac5f2.dir/src.cxx.o.d -o CMakeFiles/cmTC_ac5f2.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-Ag7dHi/src.cxx"
+        Linking CXX executable cmTC_ac5f2
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ac5f2.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_ac5f2.dir/src.cxx.o -o cmTC_ac5f2
+        
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:238 (cxx_feature_check)"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "COMPILE_HAVE_THREAD_SAFETY_ATTRIBUTES"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_7780f/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_7780f.dir/build.make CMakeFiles/cmTC_7780f.dir/build
+        Building CXX object CMakeFiles/cmTC_7780f.dir/thread_safety_attributes.cpp.o
+        /usr/bin/c++  -I"/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/include" -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety  -std=c++17 -arch arm64 -MD -MT CMakeFiles/cmTC_7780f.dir/thread_safety_attributes.cpp.o -MF CMakeFiles/cmTC_7780f.dir/thread_safety_attributes.cpp.o.d -o CMakeFiles/cmTC_7780f.dir/thread_safety_attributes.cpp.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/thread_safety_attributes.cpp"
+        Linking CXX executable cmTC_7780f
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7780f.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_7780f.dir/thread_safety_attributes.cpp.o -o cmTC_7780f
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_THREAD_SAFETY_ATTRIBUTES"
+      cached: true
+      stdout: |
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/AddCXXCompilerFlag.cmake:34 (check_cxx_compiler_flag)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:287 (add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_CXX_FLAG_COVERAGE"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-6QLVgc"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-6QLVgc"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "HAVE_CXX_FLAG_COVERAGE"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-6QLVgc'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_701a6/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_701a6.dir/build.make CMakeFiles/cmTC_701a6.dir/build
+        Building CXX object CMakeFiles/cmTC_701a6.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_CXX_FLAG_COVERAGE  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety  --coverage -std=c++17 -arch arm64   --coverage -MD -MT CMakeFiles/cmTC_701a6.dir/src.cxx.o -MF CMakeFiles/cmTC_701a6.dir/src.cxx.o.d -o CMakeFiles/cmTC_701a6.dir/src.cxx.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeScratch/TryCompile-6QLVgc/src.cxx"
+        Linking CXX executable cmTC_701a6
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_701a6.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety  --coverage -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_701a6.dir/src.cxx.o -o cmTC_701a6
+        
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:311 (cxx_feature_check)"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "COMPILE_HAVE_STD_REGEX"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_c16fb/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_c16fb.dir/build.make CMakeFiles/cmTC_c16fb.dir/build
+        Building CXX object CMakeFiles/cmTC_c16fb.dir/std_regex.cpp.o
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety  -std=c++17 -arch arm64 -MD -MT CMakeFiles/cmTC_c16fb.dir/std_regex.cpp.o -MF CMakeFiles/cmTC_c16fb.dir/std_regex.cpp.o.d -o CMakeFiles/cmTC_c16fb.dir/std_regex.cpp.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/std_regex.cpp"
+        Linking CXX executable cmTC_c16fb
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c16fb.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_c16fb.dir/std_regex.cpp.o -o cmTC_c16fb
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_STD_REGEX"
+      cached: true
+      stdout: |
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:312 (cxx_feature_check)"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "COMPILE_HAVE_GNU_POSIX_REGEX"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_e709e/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_e709e.dir/build.make CMakeFiles/cmTC_e709e.dir/build
+        Building CXX object CMakeFiles/cmTC_e709e.dir/gnu_posix_regex.cpp.o
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety  -std=c++17 -arch arm64 -MD -MT CMakeFiles/cmTC_e709e.dir/gnu_posix_regex.cpp.o -MF CMakeFiles/cmTC_e709e.dir/gnu_posix_regex.cpp.o.d -o CMakeFiles/cmTC_e709e.dir/gnu_posix_regex.cpp.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/gnu_posix_regex.cpp"
+        /Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/gnu_posix_regex.cpp:1:10: fatal error: 'gnuregex.h' file not found
+            1 | #include <gnuregex.h>
+              |          ^~~~~~~~~~~~
+        1 error generated.
+        make[1]: *** [CMakeFiles/cmTC_e709e.dir/gnu_posix_regex.cpp.o] Error 1
+        make: *** [cmTC_e709e/fast] Error 2
+        
+      exitCode: 2
+    runResult:
+      variable: "RUN_HAVE_GNU_POSIX_REGEX"
+      cached: true
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:313 (cxx_feature_check)"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "COMPILE_HAVE_POSIX_REGEX"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_eeb58/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_eeb58.dir/build.make CMakeFiles/cmTC_eeb58.dir/build
+        Building CXX object CMakeFiles/cmTC_eeb58.dir/posix_regex.cpp.o
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety  -std=c++17 -arch arm64 -MD -MT CMakeFiles/cmTC_eeb58.dir/posix_regex.cpp.o -MF CMakeFiles/cmTC_eeb58.dir/posix_regex.cpp.o.d -o CMakeFiles/cmTC_eeb58.dir/posix_regex.cpp.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/posix_regex.cpp"
+        Linking CXX executable cmTC_eeb58
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_eeb58.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_eeb58.dir/posix_regex.cpp.o -o cmTC_eeb58
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_POSIX_REGEX"
+      cached: true
+      stdout: |
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:322 (cxx_feature_check)"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "COMPILE_HAVE_STEADY_CLOCK"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_b169b/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_b169b.dir/build.make CMakeFiles/cmTC_b169b.dir/build
+        Building CXX object CMakeFiles/cmTC_b169b.dir/steady_clock.cpp.o
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety  -std=c++17 -arch arm64 -MD -MT CMakeFiles/cmTC_b169b.dir/steady_clock.cpp.o -MF CMakeFiles/cmTC_b169b.dir/steady_clock.cpp.o.d -o CMakeFiles/cmTC_b169b.dir/steady_clock.cpp.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/steady_clock.cpp"
+        Linking CXX executable cmTC_b169b
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b169b.dir/link.txt --verbose=1
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_b169b.dir/steady_clock.cpp.o -o cmTC_b169b
+        
+      exitCode: 0
+    runResult:
+      variable: "RUN_HAVE_STEADY_CLOCK"
+      cached: true
+      stdout: |
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "build-bench-fetch/_deps/googlebenchmark-src/cmake/CXXFeatureCheck.cmake:57 (try_run)"
+      - "build-bench-fetch/_deps/googlebenchmark-src/CMakeLists.txt:326 (cxx_feature_check)"
+    directories:
+      source: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp"
+      binary: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/Modules;/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake"
+      CMAKE_OSX_ARCHITECTURES: ""
+      CMAKE_OSX_DEPLOYMENT_TARGET: ""
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "COMPILE_HAVE_PTHREAD_AFFINITY"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_3966c/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_3966c.dir/build.make CMakeFiles/cmTC_3966c.dir/build
+        Building CXX object CMakeFiles/cmTC_3966c.dir/pthread_affinity.cpp.o
+        /usr/bin/c++   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -Wshorten-64-to-32  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing  -Wthread-safety  -std=c++17 -arch arm64 -MD -MT CMakeFiles/cmTC_3966c.dir/pthread_affinity.cpp.o -MF CMakeFiles/cmTC_3966c.dir/pthread_affinity.cpp.o.d -o CMakeFiles/cmTC_3966c.dir/pthread_affinity.cpp.o -c "/Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/pthread_affinity.cpp"
+        /Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/pthread_affinity.cpp:3:3: error: unknown type name 'cpu_set_t'
+            3 |   cpu_set_t set;
+              |   ^
+        /Users/alexander/Documents/документы/Яндекс/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-src/cmake/pthread_affinity.cpp:5:23: error: use of undeclared identifier 'CPU_SETSIZE'
+            5 |   for (int i = 0; i < CPU_SETSIZE; ++i) {
+              |                       ^
+        2 errors generated.
+        make[1]: *** [CMakeFiles/cmTC_3966c.dir/pthread_affinity.cpp.o] Error 1
+        make: *** [cmTC_3966c/fast] Error 2
+        
+      exitCode: 2
+    runResult:
+      variable: "RUN_HAVE_PTHREAD_AFFINITY"
+      cached: true
+...
