@@ -1,9 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/cmake_install.cmake",
-		"/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-build/cmake_install.cmake",
-		"/Users/alexander/Documents/\u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/\u042f\u043d\u0434\u0435\u043a\u0441/Lock-Free MPMC Job System/build-bench-fetch/_deps/googlebenchmark-build/src/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
