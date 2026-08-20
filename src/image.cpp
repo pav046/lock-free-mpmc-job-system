@@ -158,3 +158,4 @@ void Image::blur_rows(Image& output, std::size_t first_row,
 }
 
 }  // namespace lockfree
+
