@@ -5,3 +5,7 @@ build-*/
 *.a
 *.dSYM/
 /blurred.ppm
+include/lockfree/mutex_queue.cpp
+.vscode
+blurred.png
+Candi.png
